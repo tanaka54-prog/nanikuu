@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="72" fill="url(#bg)"/>
+
+  <!-- plate -->
+  <g filter="url(#shadow)">
+    <circle cx="600" cy="420" r="260" fill="#ffffff"/>
+    <circle cx="600" cy="420" r="210" fill="#f8fafc"/>
+    <circle cx="600" cy="420" r="160" fill="#ffffff"/>
+  </g>
+
+  <!-- fork & knife -->
+  <g opacity="0.55" fill="#94a3b8">
+    <rect x="308" y="280" width="26" height="360" rx="12"/>
+    <rect x="280" y="280" width="20" height="140" rx="10"/>
+    <rect x="340" y="280" width="20" height="140" rx="10"/>
+    <rect x="310" y="280" width="22" height="140" rx="10"/>
+
+    <rect x="866" y="280" width="26" height="360" rx="12"/>
+    <rect x="828" y="280" width="18" height="130" rx="9"/>
+    <rect x="912" y="280" width="18" height="130" rx="9"/>
+  </g>
+
+  <text x="600" y="735" text-anchor="middle" font-size="44" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif" fill="#64748b" letter-spacing="2">
+    No Photo Yet
+  </text>
+</svg>
